@@ -6,6 +6,30 @@ The developers can do it in two different ways.
 
 ###1. Override the SDK's notification receiver.###
 
+Change the receiver for rich push messages with your receiver name in `AndroidManifest.xml`
+
+```xml
+<!-- Important: Replace 'com.blueshift.sampleapp' with your app's package name -->
+<receiver android:name="YOUR_RECEIVER_NAME">
+    <intent-filter>
+        <action android:name="com.blueshift.sampleapp.RICH_PUSH_RECEIVED" />
+
+        <category android:name="com.blueshift.sampleapp" />
+    </intent-filter>
+</receiver>
+```
+
+Now implement your logic inside onReceive of this custom receiver.
+
+```java
+public class CustomPushReceiver extends BroadcastReceiver {
+    @Override
+    public void onReceive(Context context, Intent intent) {
+        /** implement your logic here **/
+    }
+}
+```
+
 ###2. Override the actions taken by SDK and implement custom actions.###
 
 Change the receiver for push message actions in `AndroidManifest.xml`
@@ -30,7 +54,7 @@ Subclass the `RichPushActionReceiver` and implement the following methods.
 **Note: Do not override `onReceive()` method.**
 
 ```java
-public class SamplePushReceiver extends RichPushActionReceiver {
+public class CustomActionReceiver extends RichPushActionReceiver {
 
     @Override
     public void displayCartPage(Context context, Message message) {
