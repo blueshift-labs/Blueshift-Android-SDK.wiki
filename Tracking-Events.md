@@ -242,5 +242,27 @@ Blueshift
         .trackPurchaseReturn(orderId, products, optionalAttr, true);
 ```
 ## 10. Product search ##
+
+The `trackProductSearch()` helps tracking the search events inside host app. Call this method when a search is performed.
+
+The method has 3 implementation, with optional filters and extra arguments.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackProductSearch(
+                skus,              // result products' sku array
+                numberOfResults,   // number of results obtained
+                pageNumber,        // page number of the result
+                query,             // search query used
+                true);             // should batch this event or not
+```
+
+With optional filters.
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackProductSearch(skus, numberOfResults, pageNumber, query, canBatchThisEvent);
+```
 ## 11. Email List ##
 ## 12. Subscriptions ##
