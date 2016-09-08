@@ -13,7 +13,7 @@ Blueshift.getInstance(context).trackAppInstall(referrerUrl, true);
 This event is called when the initialization() method is called. This happens each time we start the app.
 
 ```java
-trackAppOpen(true);
+Blueshift.getInstance(context).trackAppOpen(true);
 ```
 
 If the user want to call this event with some additional parameter, they can do it by calling the following method.
@@ -24,7 +24,7 @@ Note: In this case the event will be triggered twice as we have it being called 
 HashMap<String, Object> additionalParams = new HashMap<>();
 /** fill values inside additionalParams **/
 
-trackAppOpen(additionalParams, canBatchThisEvent);
+Blueshift.getInstance(context).trackAppOpen(additionalParams, canBatchThisEvent);
 ```
 
 ## Notification tracking events ##
