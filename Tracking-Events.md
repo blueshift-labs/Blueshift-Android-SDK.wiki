@@ -288,4 +288,47 @@ Blueshift
 
 ```
 ## 11. Email List ##
+
+### i. Subscribe for email list ###
+
+The `trackEmailListSubscription()` method can be used for tracking email subscription event.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackEmailListSubscription(email, true);
+```
+
+With optional additional parameters
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackEmailListSubscription(email, optionalAttr, true);
+```
+
+### ii. Unsubscribe from email list ###
+
+The `trackEmailListUnsubscription()` method can be used for tracking email unsubscription event.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackEmailListUnsubscription(email, true);
+```
+
+With optional additional parameters
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackEmailListUnsubscription(email, optionalAttr, true);
+```
+
 ## 12. Subscriptions ##
