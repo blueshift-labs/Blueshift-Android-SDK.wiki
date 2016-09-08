@@ -30,6 +30,8 @@ public class CustomPushReceiver extends BroadcastReceiver {
 }
 ```
 
+**Note: This will disable dialog notification rendering**
+
 ###2. Override Notification Action Receiver ###
 
 Change the receiver for push message actions in `AndroidManifest.xml`
