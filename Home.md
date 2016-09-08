@@ -32,7 +32,3 @@ dependencies {
 ### 3. From jCenter ###
 
 // Todo: add the library in jCenter
-
-## Event tracking ##
-
-## Notifications ##
