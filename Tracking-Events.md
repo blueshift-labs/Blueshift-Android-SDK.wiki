@@ -218,6 +218,29 @@ Blueshift
         .trackPurchaseCancel(orderId, optionalAttr, true);
 ```
 ## 9. Purchase return ##
+The `trackPurchaseReturn()` method tracks the purchase return. You may call this api once the purchase return Api call is complete.
+
+Assume `order` is an order which is returned.
+
+```java
+String orderId = order.getOrderId();
+// implement `getReturnedProducts` to return required products array.
+Product[] products = order.getReturnedProducts();
+
+Blueshift
+        .getInstance(mContext)
+        .trackPurchaseReturn(orderId, products, true);
+```
+If any additional parameters are to be sent along.
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackPurchaseReturn(orderId, products, optionalAttr, true);
+```
 ## 10. Product search ##
 ## 11. Email List ##
 ## 12. Subscriptions ##
