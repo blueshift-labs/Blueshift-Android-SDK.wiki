@@ -1,13 +1,13 @@
-##Tracking Events##
+#Tracking Events#
 
 The SDK allows the client app to track predefined and user defined events and send to blueshift.
 
 We have methods to track predefined set of events. The developer needs to just call them with requires arguments and it is done.
 
 
-##Event tracking APIs##
+#Event tracking APIs#
 
-### 1. Custom Events ###
+## 1. Custom Events ##
 
 The `trackEvent()` method helps the developer to track custom events created by them with custom attributes.
 
@@ -20,7 +20,7 @@ params.put("profession", "paleontologist");
 Blueshift.getInstance(mContext).trackEvent("contact_info", params, true);
 ```
 
-### 2. Identify ###
+## 2. Identify ##
 
 The `identify` event is used for identifying the end-user logged into the app. There is 3 different ways to identify a user. Using email, device id (Android Ad Id) and retailer customer id given to the user. The following examples will help you call identify event based on your requirement.
 
@@ -49,7 +49,7 @@ Blueshift
         .identifyUser("identify_field_name", "unique_value", null, false);
 ```
 
-### 3. Screen View ###
+## 3. Screen View ##
 
 You may call the `trackScreenView()` method to send page_load event. The method has two implementations, one to take the instance of activity and the other one to take a custom screen name set by the developer.
 
@@ -65,7 +65,7 @@ Blueshift
         .trackScreenView("product page", true);
 ```
 
-### 4. Product View ###
+## 4. Product View ##
 
 The `trackProductView()` method can be used to track views of a particular product. It also takes the common attributes like sku and category id. Developer is also allowed to pass additional parameters as `HashMap`.
 
@@ -88,7 +88,7 @@ Blueshift
         .trackProductView(sku, categoryId, optionalAttr, true);
 ```
 
-### 5. Add to Cart ###
+## 5. Add to Cart ##
 
 The `trackAddToCart()` method can be used for tracking add to cart event. This can be called when the add to cart button is clicked. Or when the add to cart API call is complete.
 
@@ -111,7 +111,7 @@ Blueshift
         .trackAddToCart(sku, quantity, optionalAttr, true);
 ```
 
-### 6. Checkout Cart ###
+## 6. Checkout Cart ##
 
 The `trackCheckoutCart()` method tracks the cart checkout event. The first argument to the method is array of products. This product model is included in the SDK. You may create instances and set the values in it using your product instance.
 
@@ -144,7 +144,7 @@ Blueshift
 
 ```
 
-### 7. Products purchase ###
+## 7. Products purchase ##
 
 The `trackProductsPurchase()` allows the developer to track a completed product purchase.
 
@@ -187,3 +187,9 @@ Blueshift
                 optionalAttr,
                 true);
 ```
+
+## 8. Purchase cancel ##
+## 9. Purchase return ##
+## 10. Product search ##
+## 11. Email List ##
+## 12. Subscriptions ##
