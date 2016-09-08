@@ -34,22 +34,22 @@ public class SamplePushReceiver extends RichPushActionReceiver {
 
     @Override
     public void displayCartPage(Context context, Message message) {
-        super.displayCartPage(context, message);
+        /** implement your action here **/
     }
 
     @Override
     public void displayProductPage(Context context, Message message) {
-        super.displayProductPage(context, message);
+        /** implement your action here **/
     }
 
     @Override
     public void displayOfferDisplayPage(Context context, Message message) {
-        super.displayOfferDisplayPage(context, message);
+        /** implement your action here **/
     }
 
     @Override
     public void openApp(Context context, Message message) {
-        super.openApp(context, message);
+        /** implement your action here **/
     }
 }
 ```
