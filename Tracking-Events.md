@@ -1,5 +1,3 @@
-#Tracking Events#
-
 The SDK allows the client app to track predefined and user defined events and send to blueshift.
 
 #Event tracking methods#
