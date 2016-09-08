@@ -106,3 +106,30 @@ Blueshift
         .getInstance(mContext)
         .trackProductView(sku, quantity, true);
 ```
+
+### 6. Checkout Cart ###
+
+The `trackCheckoutCart()` method tracks the cart checkout event. The first argument to the method is array of products. This product model is included in the SDK. You may create instances and set the values in it using your product instance.
+
+```java
+// implements `buildProductArray()` to return required product array.
+Product[] products = buildProductArray();
+
+float revenue = cart.getRevenue();
+float discount = cart.getDiscount();
+String coupon = cart.AppliedCounpon();
+
+Blueshift
+        .getInstance(mContext)
+        .trackProductView(products, revenue, discount, coupon, true);
+
+/** if any additional parameters are there, **/
+
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackProductView(products, revenue, discount, coupon, optionalAttr, true);
+
+```
