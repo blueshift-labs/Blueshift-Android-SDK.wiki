@@ -55,11 +55,15 @@ Blueshift.getInstance(mContext).trackScreenView("product page", true);
 
 ### 4. Product View ###
 
-The `trackProductView()` method can be used to track views of a particular product. It also takes the common attributes sku and category id.
+The `trackProductView()` method can be used to track views of a particular product. It also takes the common attributes like sku and category id. Developer is also allowed to pass additional parameters as `HashMap`.
 
 ```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
 String sku = product.getSku();
 int categoryId = product.getCategoryId();
 
-Blueshift.getInstance(mContext).trackProductView(sku, categoryId, true);
+Blueshift.getInstance(mContext).trackProductView(sku, categoryId, optionalAttr, true);
 ```
+
