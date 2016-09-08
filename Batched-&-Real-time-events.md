@@ -1,8 +1,8 @@
-We support two types of events tracking. One is real-time events and the other one is batched events (bulk events)
+The developer can configure the SDK to send events real-time or batched using the Blueshift Bulk Events API. 
 
-The events called inside SDK is always considered as a batch event.
+There are certain events (pageload) that pre-configured by the SDK. These events are always sent in batches. 
 
-For all the events the developer implement has the flexibility to specify if it is a real-time event or we should send it in next batch. Each method has an argument that asks the developer whether this event needs to be batched or not. You can find this argument at the end of each method's arguments list.
+Each method The SDK allows the For any event that you implement  the events the developer implement has the flexibility to specify if it is a real-time event or we should send it in next batch. Each method has an argument that asks the developer whether this event needs to be batched or not. You can find this argument at the end of each method's arguments list.
 
 ## Batched events ##
 
