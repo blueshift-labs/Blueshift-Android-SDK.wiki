@@ -92,6 +92,8 @@ Blueshift
 
 The `trackAddToCart()` method can be used for tracking add to cart event. This can be called when the add to cart button is clicked. Or when the add to cart API call is complete.
 
+Assume that the `product` object in the following code is an instance of host app's product model.
+
 ```java
 String sku = product.getSku();
 int quantity = product.getQuantity();
@@ -114,6 +116,8 @@ Blueshift
 ## 6. Checkout Cart ##
 
 The `trackCheckoutCart()` method tracks the cart checkout event. The first argument to the method is array of products. This product model is included in the SDK. You may create instances and set the values in it using your product instance.
+
+Assume the `cart` object contains all the required values.
 
 ```java
 float revenue = cart.getRevenue();
@@ -147,6 +151,8 @@ Blueshift
 ## 7. Products purchase ##
 
 The `trackProductsPurchase()` allows the developer to track a completed product purchase.
+
+Assume that the `order' object contains all the required values.
 
 
 ```java
@@ -189,6 +195,28 @@ Blueshift
 ```
 
 ## 8. Purchase cancel ##
+
+The `trackPurchaseCancel()` tracks the cancellation event for an completed order.
+
+Assume the object `order` contains the required fields.
+
+```java
+String orderId = order.getOrderId();
+
+Blueshift
+        .getInstance(mContext)
+        .trackPurchaseCancel(orderId, true);
+```
+If any additional parameters are to be sent along.
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackPurchaseCancel(orderId, optionalAttr, true);
+```
 ## 9. Purchase return ##
 ## 10. Product search ##
 ## 11. Email List ##
