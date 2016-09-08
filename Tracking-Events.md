@@ -1,4 +1,4 @@
-The SDK allows the client app to track predefined and user defined events and send to blueshift.
+The SDK supports certain pre-defined events like Identify, Purchase. In addition, your application can send custom events to Blueshift. 
 
 #Event tracking methods#
 
