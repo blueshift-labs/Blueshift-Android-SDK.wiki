@@ -1,8 +1,8 @@
-There are some events the sdk tracks inside in it. Such as App open, App install, Notification tracking etc.
+The SDK supports tracking of certain events - App Open, App Install and Notification tracking natively. For these events the application doesn't need to call any method.
 
 ## Install tracking ##
 
-This event is called by the sdk to send the referrer details received when the app is installed.
+This event is called by the SDK to send the referrer details received when the application is installed.
 
 ```java
 Blueshift.getInstance(context).trackAppInstall(referrerUrl, true);
@@ -10,15 +10,15 @@ Blueshift.getInstance(context).trackAppInstall(referrerUrl, true);
 
 ## App open ##
 
-This event is called when the initialization() method is called. This happens each time we start the app.
+This event is called when the initialization() method is called. This happens each time the users start the application.
 
 ```java
 Blueshift.getInstance(context).trackAppOpen(true);
 ```
 
-If the user want to call this event with some additional parameter, they can do it by calling the following method.
+The App Open event can be called with additional parameters using the following method: 
 
-Note: In this case the event will be triggered twice as we have it being called inside sdk
+Note: In this case the App Open event will be triggered twice as it has already been called inside the SDK
 
 ```java
 HashMap<String, Object> additionalParams = new HashMap<>();
@@ -29,7 +29,7 @@ Blueshift.getInstance(context).trackAppOpen(additionalParams, canBatchThisEvent)
 
 ## Notification tracking events ##
 
-The developer will need to implement these event tracking when they are overriding the sdk's notification framework to have their own notifications implementation.
+These events enable accurate tracking and statistics around push notifications. If the application uses different framework/methods to render the push notifications, the below methods would need to be implemented to ensure accurate tracking of push notifications. 
 
 ### 1. Notification View ###
 
@@ -49,7 +49,7 @@ Blueshift.getInstance(context).trackNotificationClick(notificationId, true);
 
 ### 3. Notification - App Open ###
 
-Called when a page from the app is opened when user clicks on the notification.
+Called when a page from the application is opened by the user clicking on the notification.
 
 ```java
 Blueshift.getInstance(context).trackNotificationPageOpen(notificationId, true);
