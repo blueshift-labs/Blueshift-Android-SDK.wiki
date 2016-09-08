@@ -2,7 +2,7 @@ The SDK supports rendering of rich push notifications.
 
 The hosp app is allowed to override the notification framework to have their own implementation.
 
-The developers can do it in two different ways.
+The developers can do it in two different ways. But it is important to call the [notification events] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/SDK-tracked-Events#notification-tracking-events) properly when developer's override the notification framework.
 
 ###1. Override the SDK's notification receiver.###
 
