@@ -20,19 +20,7 @@ params.put("profession", "paleontologist");
 Blueshift.getInstance(mContext).trackEvent("contact_info", params, true);
 ```
 
-### 2. Track Screen View ###
-
-You may call the `trackScreenView()` method to send page_load event. The method has two implementations, one to take the instance of activity and the other one to take a custom screen name set by the developer.
-
-```java
-// with instance of activity
-Blueshift.getInstance(mContext).trackScreenView(this, true);
-
-// with custom screen name
-Blueshift.getInstance(mContext).trackScreenView("product page", true);
-```
-
-### 3. Identify ###
+### 2. Identify ###
 
 The `identify` event is used for identifying the end-user logged into the app. There is 3 different ways to identify a user. Using email, device id (Android Ad Id) and retailer customer id given to the user. The following examples will help you call identify event based on your requirement.
 
@@ -51,4 +39,27 @@ The developer is also allowed to call the `identifyUser()` method to use other f
 
 ```java
 Blueshift.getInstance(mContext).identifyUser("identify_field_name", "unique_value", null, false);
+```
+
+### 3. Screen View ###
+
+You may call the `trackScreenView()` method to send page_load event. The method has two implementations, one to take the instance of activity and the other one to take a custom screen name set by the developer.
+
+```java
+// with instance of activity
+Blueshift.getInstance(mContext).trackScreenView(this, true);
+
+// with custom screen name
+Blueshift.getInstance(mContext).trackScreenView("product page", true);
+```
+
+### 4. Product View ###
+
+The `trackProductView()` method can be used to track views of a particular product. It also takes the common attributes sku and category id.
+
+```java
+String sku = product.getSku();
+int categoryId = product.getCategoryId();
+
+Blueshift.getInstance(mContext).trackProductView(sku, categoryId, true);
 ```
