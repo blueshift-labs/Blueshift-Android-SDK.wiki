@@ -1,4 +1,4 @@
-Follow these steps one by one to setup the SDK.
+Follow the steps to setup the Android SDK.
 
 ## Permissions required ##
 
