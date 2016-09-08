@@ -31,7 +31,7 @@ Add the following permissions to your `AndroidManifest.xml`
 
 ## Rich push notification ##
 
-Add the following block inside `<application>` tag. This part is required to receive GCM push messages in your app.
+Add the following block inside `<application>` tag. This part ensures that your application can receive GCM push notifications.
 
 ```xml
 <receiver
@@ -92,7 +92,7 @@ configuration.setProductPage(ProductActivity.class);            // provide produ
 configuration.setCartPage(CartActivity.class);                  // provide cart activity class
 configuration.setOfferDisplayPage(OfferDisplayActivity.class);  // provide offers activity class
 
-// This time is used as batch interval for bulk events api call. 30 min if not set.
+// This is the time interval used for batching events which are then sent to Blueshift using the bulk events api call. It defaults to 30 min if not set.
 // It is recommended to use one of the following for API < 19 devices.
 // AlarmManager.INTERVAL_FIFTEEN_MINUTES
 // AlarmManager.INTERVAL_HALF_HOUR
@@ -120,6 +120,6 @@ userInfo.setEmail(email);
 userInfo.save(context);
 ```
 
-That's it! You are all set to start using the sdk.!
+That's it! You are all set to start using the sdk!
 
-Now you can go on and start [tracking events!] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
+Next step is to start [tracking events!] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
