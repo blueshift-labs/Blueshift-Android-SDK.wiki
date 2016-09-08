@@ -119,3 +119,7 @@ userInfo.setEmail(email);
 // It is important to save the instance once an updation is made on UserInfo
 userInfo.save(context);
 ```
+
+That's it! You are all set to start using the sdk.!
+
+Now you can go on and start [tracking events!] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
