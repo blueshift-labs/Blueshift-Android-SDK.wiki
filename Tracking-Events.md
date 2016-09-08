@@ -2,10 +2,7 @@
 
 The SDK allows the client app to track predefined and user defined events and send to blueshift.
 
-We have methods to track predefined set of events. The developer needs to just call them with requires arguments and it is done.
-
-
-#Event tracking APIs#
+#Event tracking methods#
 
 ## 1. Custom Events ##
 
