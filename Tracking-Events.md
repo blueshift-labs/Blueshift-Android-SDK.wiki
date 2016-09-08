@@ -146,7 +146,17 @@ Blueshift
 
 ### 7. Products purchase ###
 
+The `trackProductsPurchase()` allows the developer to track a completed product purchase.
+
+
 ```java
+String orderId = order.getOrderId();
+Product[] products = order.getProducts();
+float revenue = order.getRevenue();
+float shippingCost = order.getShippingCost();
+float discount = order.getDiscount();
+String coupon = order.getAppliedCoupon();
+
 Blueshift
         .getInstance(mContext)
         .trackProductsPurchase(
@@ -155,8 +165,25 @@ Blueshift
                 revenue,
                 shippingCost,
                 discount,
-                coupon,
-                null, 
+                coupon, 
                 true);
 
+```
+If any additional parameters are to be sent along.
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackProductsPurchase(
+                orderId,
+                products,
+                revenue,
+                shippingCost,
+                discount,
+                coupon, 
+                optionalAttr,
+                true);
 ```
