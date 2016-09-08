@@ -251,18 +251,41 @@ The method has 3 implementation, with optional filters and extra arguments.
 Blueshift
         .getInstance(mContext)
         .trackProductSearch(
-                skus,              // result products' sku array
-                numberOfResults,   // number of results obtained
-                pageNumber,        // page number of the result
-                query,             // search query used
-                true);             // should batch this event or not
+                skus,              // array of sku of products in result (String[])
+                numberOfResults,   // number of results obtained (int)
+                pageNumber,        // page number of the result (int)
+                query,             // search query used (String)
+                true);             
 ```
 
 With optional filters.
+
 ```java
 Blueshift
         .getInstance(mContext)
-        .trackProductSearch(skus, numberOfResults, pageNumber, query, canBatchThisEvent);
+        .trackProductSearch(
+                skus,              // array of sku of products in result (String[])
+                numberOfResults,   // number of results obtained (int)
+                pageNumber,        // page number of the result (int)
+                query,             // search query used (String)
+                filters,           // filters applied in this search (HashMap<String,Object>)
+                true);             
+```
+
+With optionalAttr values
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackProductSearch(
+                skus,              // array of sku of products in result (String[])
+                numberOfResults,   // number of results obtained (int)
+                pageNumber,        // page number of the result (int)
+                query,             // search query used (String)
+                filters,           // filters applied in this search (HashMap<String,Object>)
+                optionalAttr,      // optional additional parameters (HashMap<String,Object>)
+                true);             
+
 ```
 ## 11. Email List ##
 ## 12. Subscriptions ##
