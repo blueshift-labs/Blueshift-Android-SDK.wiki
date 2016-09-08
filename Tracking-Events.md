@@ -332,3 +332,100 @@ Blueshift
 ```
 
 ## 12. Subscriptions ##
+
+The APIs under this section is used to track the events on a subscription.
+
+### i. Initialize ###
+
+Initializes the subscription. If the subscription state is `SubscriptionState.START` or `SubscriptionState.UPGRADE` event "subscription_upgrade" is fired, else if the state is `SubscriptionState.DOWNGRADE`, then event "subscription_downgrade" is fired.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionInitialization(
+                subscriptionState,   // subscription state
+                cycleType,           // type of subscription period (Ex: weekly, yearly etc)
+                cycleLength,         // length of subscription period
+                subscriptionType,    // type of subscription (generally the title)
+                price,               // cost of subscription for selected period
+                startDate,           // subscription activation date (in millis)
+                true);
+```
+With optional additional parameters
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionInitialization(
+                subscriptionState,   // subscription state
+                cycleType,           // type of subscription period (Ex: weekly, yearly etc)
+                cycleLength,         // length of subscription period
+                subscriptionType,    // type of subscription (generally the title)
+                price,               // cost of subscription for selected period
+                startDate,           // subscription activation date (in millis)
+                optionalAttr,
+                true);
+```
+
+### ii. Pause ###
+
+The `trackSubscriptionPause()` method will downgrade your currently active subscription.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionPause(true)
+```
+With optional additional parameters
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionPause(optionalAttr, true)
+```
+
+### iii. Resume/UnPause ###
+
+The `trackSubscriptionUnpause()` method will downgrade your currently paused subscription.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionUnpause(true)
+```
+With optional additional parameters
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionUnpause(optionalAttr, true)
+```
+
+### iv. Cancel ###
+
+The `trackSubscriptionCancel()` can be used for tracking the cancellation of currently running subscription.
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionCancel(true)
+```
+With optional additional parameters
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+Blueshift
+        .getInstance(mContext)
+        .trackSubscriptionCancel(optionalAttr, true)
+```
