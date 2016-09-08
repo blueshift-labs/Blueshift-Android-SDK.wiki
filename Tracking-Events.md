@@ -70,20 +70,22 @@ Blueshift
 The `trackProductView()` method can be used to track views of a particular product. It also takes the common attributes like sku and category id. Developer is also allowed to pass additional parameters as `HashMap`.
 
 ```java
-HashMap optionalAttr = new HashMap<>();
-// .. fill in optional attributes .. //
-
 String sku = product.getSku();
 int categoryId = product.getCategoryId();
 
 Blueshift
         .getInstance(mContext)
-        .trackProductView(sku, categoryId, optionalAttr, true);
+        .trackProductView(sku, categoryId, true);
+```
+If any additional parameters are to be sent along.
 
-// if no `optionalAttr` available,
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
 Blueshift
         .getInstance(mContext)
-        .trackProductView(sku, categoryId, true);
+        .trackProductView(sku, categoryId, optionalAttr, true);
 ```
 
 ### 5. Add to Cart ###
@@ -91,20 +93,22 @@ Blueshift
 The `trackAddToCart()` method can be used for tracking add to cart event. This can be called when the add to cart button is clicked. Or when the add to cart API call is complete.
 
 ```java
-HashMap optionalAttr = new HashMap<>();
-// .. fill in optional attributes .. //
-
 String sku = product.getSku();
 int quantity = product.getQuantity();
 
 Blueshift
         .getInstance(mContext)
-        .trackProductView(sku, quantity, optionalAttr, true);
+        .trackAddToCart(sku, quantity, true);
+```
+If any additional parameters are to be sent along.
 
-// if no `optionalAttr` available,
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
 Blueshift
         .getInstance(mContext)
-        .trackProductView(sku, quantity, true);
+        .trackAddToCart(sku, quantity, optionalAttr, true);
 ```
 
 ### 6. Checkout Cart ###
@@ -112,24 +116,47 @@ Blueshift
 The `trackCheckoutCart()` method tracks the cart checkout event. The first argument to the method is array of products. This product model is included in the SDK. You may create instances and set the values in it using your product instance.
 
 ```java
-// implements `buildProductArray()` to return required product array.
-Product[] products = buildProductArray();
-
 float revenue = cart.getRevenue();
 float discount = cart.getDiscount();
 String coupon = cart.AppliedCounpon();
+// implements `buildProductArray()` to return required product array.
+Product[] products = buildProductArray();
 
 Blueshift
         .getInstance(mContext)
-        .trackProductView(products, revenue, discount, coupon, true);
+        .trackCheckoutCart(products, revenue, discount, coupon, true);
+```
+If any additional parameters are to be sent along.
 
-/** if any additional parameters are there, **/
-
+```java
 HashMap optionalAttr = new HashMap<>();
 // .. fill in optional attributes .. //
 
 Blueshift
         .getInstance(mContext)
-        .trackProductView(products, revenue, discount, coupon, optionalAttr, true);
+        .trackCheckoutCart(
+                products,
+                revenue,
+                discount,
+                coupon,
+                optionalAttr,
+                true);
+
+```
+
+### 7. Products purchase ###
+
+```java
+Blueshift
+        .getInstance(mContext)
+        .trackProductsPurchase(
+                orderId,
+                products,
+                revenue,
+                shippingCost,
+                discount,
+                coupon,
+                null, 
+                true);
 
 ```
