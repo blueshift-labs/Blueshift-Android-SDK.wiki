@@ -65,5 +65,24 @@ String sku = product.getSku();
 int categoryId = product.getCategoryId();
 
 Blueshift.getInstance(mContext).trackProductView(sku, categoryId, optionalAttr, true);
+
+// if no `optionalAttr` available,
+Blueshift.getInstance(mContext).trackProductView(sku, categoryId, true);
 ```
 
+### 5. Add to Cart ###
+
+The `trackAddToCart()` method can be used for tracking add to cart event. This can be called when the add to cart button is clicked. Or when the add to cart API call is complete.
+
+```java
+HashMap optionalAttr = new HashMap<>();
+// .. fill in optional attributes .. //
+
+String sku = product.getSku();
+int quantity = product.getQuantity();
+
+Blueshift.getInstance(mContext).trackProductView(sku, quantity, optionalAttr, true);
+
+// if no `optionalAttr` available,
+Blueshift.getInstance(mContext).trackProductView(sku, quantity, true);
+```
