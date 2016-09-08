@@ -26,19 +26,27 @@ The `identify` event is used for identifying the end-user logged into the app. T
 
 ```java
 // using email. call this method when sign in with `email` is success
-Blueshift.getInstance(mContext).identifyUserByEmail(email, null, false);
+Blueshift
+        .getInstance(mContext)
+        .identifyUserByEmail(email, null, false);
 
 // using device id
-Blueshift.getInstance(mContext).identifyUserByDeviceId(deviceId, null, false);
+Blueshift
+        .getInstance(mContext)
+        .identifyUserByDeviceId(deviceId, null, false);
 
 // using customer id. call this method when sign in returns a valid `customerId`
-Blueshift.getInstance(mContext).identifyUserByCustomerId(customerId, null, false);
+Blueshift
+        .getInstance(mContext)
+        .identifyUserByCustomerId(customerId, null, false);
 ```
 
 The developer is also allowed to call the `identifyUser()` method to use other fields for sending `identify` event other than above mentioned 3. (Not recommended)
 
 ```java
-Blueshift.getInstance(mContext).identifyUser("identify_field_name", "unique_value", null, false);
+Blueshift
+        .getInstance(mContext)
+        .identifyUser("identify_field_name", "unique_value", null, false);
 ```
 
 ### 3. Screen View ###
@@ -47,10 +55,14 @@ You may call the `trackScreenView()` method to send page_load event. The method 
 
 ```java
 // with instance of activity
-Blueshift.getInstance(mContext).trackScreenView(this, true);
+Blueshift
+        .getInstance(mContext)
+        .trackScreenView(this, true);
 
 // with custom screen name
-Blueshift.getInstance(mContext).trackScreenView("product page", true);
+Blueshift
+        .getInstance(mContext)
+        .trackScreenView("product page", true);
 ```
 
 ### 4. Product View ###
@@ -64,10 +76,14 @@ HashMap optionalAttr = new HashMap<>();
 String sku = product.getSku();
 int categoryId = product.getCategoryId();
 
-Blueshift.getInstance(mContext).trackProductView(sku, categoryId, optionalAttr, true);
+Blueshift
+        .getInstance(mContext)
+        .trackProductView(sku, categoryId, optionalAttr, true);
 
 // if no `optionalAttr` available,
-Blueshift.getInstance(mContext).trackProductView(sku, categoryId, true);
+Blueshift
+        .getInstance(mContext)
+        .trackProductView(sku, categoryId, true);
 ```
 
 ### 5. Add to Cart ###
@@ -81,8 +97,12 @@ HashMap optionalAttr = new HashMap<>();
 String sku = product.getSku();
 int quantity = product.getQuantity();
 
-Blueshift.getInstance(mContext).trackProductView(sku, quantity, optionalAttr, true);
+Blueshift
+        .getInstance(mContext)
+        .trackProductView(sku, quantity, optionalAttr, true);
 
 // if no `optionalAttr` available,
-Blueshift.getInstance(mContext).trackProductView(sku, quantity, true);
+Blueshift
+        .getInstance(mContext)
+        .trackProductView(sku, quantity, true);
 ```
