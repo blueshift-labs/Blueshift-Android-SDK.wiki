@@ -10,12 +10,12 @@ The current version of the SDK supports the following features:
    * Banner and lock screen push notifications for iOS
    * Image based push notifications for Android
    * Interactive push notifications - Include to call to actions buttons right within your push notifications
-   * Alert box notifications for Android and iOS 
+   * Alert box notifications for Android and iOS (coming soon)
    * Send rich push notifications with custom landing pages, images etc. 
 2. Ability to send custom JSON directly to your app. 
 3. Comprehensive Stats on Push Campaigns - Measure deliverability/views, clicks, orders and revenue for push campaigns.
 4. Track daily un-installs by running pre-configured silent push campaigns.
-5. Ready integration for basic events like Identity, Product View, Add to Cart, Checkout, Purchase, App Install ()
+5. Ready integration for basic events like Identity, Product View, Add to Cart, Checkout, Purchase, App Install 
 6. Easy single method integration to send custom events relevant to your app
 7. Native support to send to events real-time or in batches
 8. Sync sending of batch events with Android Alarm manager to ensure optimal battery and network consumption by your app (Available only for Android)
