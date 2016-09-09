@@ -17,32 +17,20 @@ Blueshift.getInstance(mContext).trackEvent("contact_info", params, true);
 
 ## 2. Identify ##
 
-The `identify` event is used for identifying the end-user logged into the app. There is 3 different ways to identify a user. Using email, device id (Android Ad Id) and retailer customer id given to the user. The following examples will help you call identify event based on your requirement.
+The `identify` event is used for identifying the end-user logged into the app. The primary identifier used to identify a user is device id(recommended to be the Android Ad id). The device id is set during the SDK initialization and is automatically sent to Blueshift. In addition to sending the device id, we recommend that you set the email and customer id where ever available. This would ensure that we a user resets the device id, we can still attribute events and generate recommendations. 
+
+The following example will help you call identify event.
 
 ```java
-// using email. call this method when sign in with `email` is success
-Blueshift
-        .getInstance(mContext)
-        .identifyUserByEmail(email, null, false);
-
-// using device id
+// Identify event with device id as the primary identifier
 Blueshift
         .getInstance(mContext)
         .identifyUserByDeviceId(deviceId, null, false);
 
-// using customer id. call this method when sign in returns a valid `customerId`
-Blueshift
-        .getInstance(mContext)
-        .identifyUserByCustomerId(customerId, null, false);
+
 ```
 
-The developer is also allowed to call the `identifyUser()` method to use other fields for sending `identify` event other than above mentioned 3. (Not recommended)
 
-```java
-Blueshift
-        .getInstance(mContext)
-        .identifyUser("identify_field_name", "unique_value", null, false);
-```
 
 ## 3. Screen View ##
 
