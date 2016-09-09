@@ -3,4 +3,4 @@
 * [Batch & Real time events] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Batched-&-Real-time-events)
 * [Events API methods] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
 * [Events tracked by SDK] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Events-tracked-by-SDK)
-* [Notifications] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Notifications)
+* [Notifications] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Push-Notifications)
