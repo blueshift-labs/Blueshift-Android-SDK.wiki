@@ -12,7 +12,7 @@ params.put("name", "Ross Geller");
 params.put("profession", "paleontologist");
 //..add more values if required..//
 
-Blueshift.getInstance(mContext).trackEvent("contact_info", params, true);
+Blueshift.getInstance(mContext).trackEvent("your_custom_event_name", params, true);
 ```
 
 ## 2. Identify ##
