@@ -95,14 +95,13 @@ configuration.setOfferDisplayPage(OfferDisplayActivity.class);  // provide offer
 // AlarmManager.INTERVAL_HOUR
 // AlarmManager.INTERVAL_HALF_DAY
 // AlarmManager.INTERVAL_DAY
-// Learn more about Batch and Real-time events [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Batch-&-Real-time-events)
 configuration.setBatchInterval(timeInMilliSeconds);             
 
 configuration.setApiKey("YOUR_BLUESHIFT_API_KEY");
 
 Blueshift.getInstance(this).initialize(configuration);
 ```
-
+Learn more about Batch and Real-time events [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Batch-&-Real-time-events)
 <a name="set_user_info"></a>
 ## Setting user info ##
 
