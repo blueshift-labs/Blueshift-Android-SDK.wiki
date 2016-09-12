@@ -2,6 +2,6 @@
 * [Integration] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki#integration)
 * [Setup SDK] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK)
 * [Batch & Real time events] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Batched-&-Real-time-events)
-* [Tracking Events API] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
+* [Events API] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
 * [Events tracked by SDK] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Events-tracked-by-SDK)
 * [Push Notifications & Alerts] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Push-Notifications)
