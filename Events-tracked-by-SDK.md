@@ -54,3 +54,11 @@ Called when a page from the application is opened by the user clicking on the no
 ```java
 Blueshift.getInstance(context).trackNotificationPageOpen(notificationId, true);
 ```
+
+### 4. Notification - Dismiss Alert ###
+
+Called when user clicks on the "dismiss" button of the dialog type notifications.
+
+```java
+Blueshift.getInstance(context).trackAlertDismiss(notificationId, true);
+```
