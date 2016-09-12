@@ -18,10 +18,6 @@ Add the following permissions to your `AndroidManifest.xml`
 <!-- Important: Replace 'com.blueshift.sampleapp' with your app's package name -->
 <uses-permission android:name="com.blueshift.sampleapp.permission.C2D_MESSAGE" />
 
-<!-- For downloading and reading images shown in notification -->
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-
 <!-- For scheduling network operations effectively -->
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
