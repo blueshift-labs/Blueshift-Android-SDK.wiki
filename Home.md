@@ -30,7 +30,7 @@ The sdk can be integrated into your application using simple steps.
   2. Add this project as a library module
 
 ### 2. Using .AAR file ###
-  1. Download the latest version of `blueshift-android-sdk` file from [here] (#)
+  1. Download the latest version of `blueshift-android-sdk` file from [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/tree/development/dist)
   2. Add it into your `/libs` folder.
   3. Modify your `build.gradle` file to contain following code.
 
