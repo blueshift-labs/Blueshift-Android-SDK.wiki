@@ -49,3 +49,5 @@ dependencies {
 ### 3. From jCenter ###
 
 // Todo: add the library in jCenter
+
+Next [Setup-SDK] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK)
