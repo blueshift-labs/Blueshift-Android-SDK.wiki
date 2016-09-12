@@ -95,6 +95,7 @@ configuration.setOfferDisplayPage(OfferDisplayActivity.class);  // provide offer
 // AlarmManager.INTERVAL_HOUR
 // AlarmManager.INTERVAL_HALF_DAY
 // AlarmManager.INTERVAL_DAY
+// Learn more about Batch and Real-time events [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Batch-&-Real-time-events)
 configuration.setBatchInterval(timeInMilliSeconds);             
 
 configuration.setApiKey("YOUR_BLUESHIFT_API_KEY");
@@ -105,7 +106,8 @@ Blueshift.getInstance(this).initialize(configuration);
 <a name="set_user_info"></a>
 ## Setting user info ##
 
-The `UserInfo` class helps sending the user related details to Blueshift. If the values are set after sign in, then they will be used for building the events params next time onwards. Here is an example of setting retailer customer id and email after user sign in.
+
+The `UserInfo` class helps sending the user related details to Blueshift. If the values are set after sign in, they will be used for building the events params for all events going forward. Here is an example of setting customer id and email after user sign in.
 
 ```java
 // sign in complete
