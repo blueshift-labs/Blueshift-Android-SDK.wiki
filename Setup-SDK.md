@@ -119,4 +119,4 @@ userInfo.save(context);
 
 That's it! You are all set to start using the sdk!
 
-Next step is to start [tracking events!] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
+Next step is to start [Tracking Events] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
