@@ -34,7 +34,7 @@ The sdk can be integrated into your application using simple steps.
   2. Add it into your `/libs` folder.
   3. Modify your `build.gradle` file to contain following code.
 
-```xml
+```java
 repositories {
     flatDir {
         dirs 'libs'
