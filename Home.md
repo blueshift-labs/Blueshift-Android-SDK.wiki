@@ -42,6 +42,12 @@ repositories {
 }
 
 dependencies {
+    // sdk used Gson for JSON parsing
+    compile 'com.google.code.gson:gson:2.6.1'
+
+    // Required to obtain Advertising Id.
+    compile 'com.google.android.gms:play-services-ads:9.6.1'
+
     compile(name: 'blueshift-android-sdk', ext: 'aar')
 }
 ```
