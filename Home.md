@@ -53,7 +53,17 @@ dependencies {
 ```
 
 ### 3. From jCenter ###
+Add the following lines to your app's `build.gradle` file.
 
-// Todo: add the library in jCenter
+dependencies {
+    // sdk used Gson for JSON parsing
+    compile 'com.google.code.gson:gson:2.6.1'
+
+    // Required to obtain Advertising Id.
+    compile 'com.google.android.gms:play-services-ads:9.6.1'
+
+    // BlueShift SDK
+    compile 'com.blueshift:android-sdk:0.5.1'
+}
 
 Next [Setup-SDK] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK)
