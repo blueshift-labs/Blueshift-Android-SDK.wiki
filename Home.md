@@ -24,10 +24,20 @@ The current version of the SDK supports the following features:
 
 ## Integration ##
 
-### 1. Add as module ###
-The sdk can be integrated into your application using simple steps.
-  1. Clone this project into your machine
-  2. Add this project as a library module
+### 1. From jCenter ###
+Add the following lines to your app's `build.gradle` file.
+```java
+dependencies {
+    // sdk uses Gson for JSON parsing
+    compile 'com.google.code.gson:gson:2.6.1'
+
+    // Required to obtain Advertising Id.
+    compile 'com.google.android.gms:play-services-ads:9.6.1'
+
+    // BlueShift SDK
+    compile 'com.blueshift:android-sdk:0.5.1'
+}
+```
 
 ### 2. Using .AAR file ###
   1. Download the latest version of `blueshift-android-sdk` file from [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/tree/master/dist)
@@ -42,28 +52,21 @@ repositories {
 }
 
 dependencies {
-    // sdk used Gson for JSON parsing
-    compile 'com.google.code.gson:gson:2.6.1'
-
-    // Required to obtain Advertising Id.
-    compile 'com.google.android.gms:play-services-ads:9.6.1'
-
-    compile(name: 'blueshift-android-sdk', ext: 'aar')
-}
-```
-
-### 3. From jCenter ###
-Add the following lines to your app's `build.gradle` file.
-
-dependencies {
-    // sdk used Gson for JSON parsing
+    // sdk uses Gson for JSON parsing
     compile 'com.google.code.gson:gson:2.6.1'
 
     // Required to obtain Advertising Id.
     compile 'com.google.android.gms:play-services-ads:9.6.1'
 
     // BlueShift SDK
-    compile 'com.blueshift:android-sdk:0.5.1'
+    compile(name: 'blueshift-android-sdk', ext: 'aar')
 }
+```
+
+### 3. Add as module ###
+The sdk can be integrated into your application using simple steps.
+  1. Clone this project into your machine
+  2. Add this project as a library module
+
 
 Next [Setup-SDK] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK)
