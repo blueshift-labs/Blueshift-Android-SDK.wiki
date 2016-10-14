@@ -28,7 +28,7 @@ public class CustomPushReceiver extends BroadcastReceiver {
 }
 ```
 
-**Note: This will disable dialog notification rendering**
+> **Note:** This will disable dialog notification rendering
 
 ###2. Override Notification Action Receiver ###
 
@@ -51,7 +51,7 @@ Change the receiver for push message actions in `AndroidManifest.xml`
 
 Subclass the `RichPushActionReceiver` and implement the following methods.
 
-**Note: Do not override `onReceive()` method.**
+> **Note:** Do not override `onReceive()` method.
 
 ```java
 public class CustomActionReceiver extends RichPushActionReceiver {
