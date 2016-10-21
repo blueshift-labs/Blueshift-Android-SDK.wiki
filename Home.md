@@ -35,12 +35,12 @@ dependencies {
     compile 'com.google.android.gms:play-services-ads:9.6.1'
 
     // BlueShift SDK
-    compile 'com.blueshift:android-sdk:0.5.1'
+    compile 'com.blueshift:android-sdk:0.6.0'
 }
 ```
 
 ### 2. Using .AAR file ###
-  1. Download the latest version of `blueshift-android-sdk` file from [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/tree/master/dist)
+  1. Download the latest version of `blueshift-android-sdk` file from [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/releases)
   2. Add it into your `/libs` folder.
   3. Modify your `build.gradle` file to contain following code.
 
@@ -59,7 +59,7 @@ dependencies {
     compile 'com.google.android.gms:play-services-ads:9.6.1'
 
     // BlueShift SDK
-    compile(name: 'blueshift-android-sdk', ext: 'aar')
+    compile(name: 'blueshift-android-sdk-0.6.0', ext: 'aar')
 }
 ```
 
