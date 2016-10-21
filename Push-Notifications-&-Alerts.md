@@ -57,22 +57,22 @@ Subclass the `RichPushActionReceiver` and implement the following methods.
 public class CustomActionReceiver extends RichPushActionReceiver {
 
     @Override
-    public void displayCartPage(Context context, Message message) {
+    public void displayCartPage(Context context, Bundle bundle) {
         /** implement your action here **/
     }
 
     @Override
-    public void displayProductPage(Context context, Message message) {
+    public void displayProductPage(Context context, Bundle bundle) {
         /** implement your action here **/
     }
 
     @Override
-    public void displayOfferDisplayPage(Context context, Message message) {
+    public void displayOfferDisplayPage(Context context, Bundle bundle) {
         /** implement your action here **/
     }
 
     @Override
-    public void openApp(Context context, Message message) {
+    public void openApp(Context context, Bundle bundle) {
         /** implement your action here **/
     }
 }
