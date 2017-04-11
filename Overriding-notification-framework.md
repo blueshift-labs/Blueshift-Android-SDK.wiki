@@ -29,3 +29,45 @@ public class AppNotificationsReceiver extends BroadcastReceiver {
 > Note: Replace `com.blueshift.sampleapp` with your package name.
 
 ## 2. Implement your own push receiver
+
+In this method you can override the `RichPushBroadcastReceiver` and completely handle the notification rendering by your own. Following steps will let you implement this.
+
+1. Override the `RichPushBroadcastReceiver` class
+
+```java
+public class AppNotificationsReceiver extends RichPushBroadcastReceiver {
+    @Override
+    public void onReceive(Context context, Intent intent) {
+        if (isMyAppsNotification(intent)) {
+            // handle your notification rendering here.
+            // Note: You have to take care of notification events explicitly
+
+        } else {
+            // Let Blueshift sdk do the notification rendering
+            super.onReceive(context, intent);
+
+            // If you want to take care of Blueshift's notification payload
+            // and implement your own notification rendering, you can do that too.
+            // for that, instead of calling super.onCreate(), implement it your own
+            // Note: You have to take care of notification events explicitly
+        } 
+    }
+
+    private boolean isMyAppsNotification(Intent intent) {
+        // check the bundle and see if it belongs to this app
+        // if yes, return true. else return false.
+        return true;
+    }
+}
+```
+
+2. Update AndroidManifest.xml
+
+replace 
+```xml
+<receiver android:name="com.blueshift.rich_push.RichPushBroadcastReceiver">
+```
+with
+```xml
+<receiver android:name=".AppNotificationsReceiver">
+```
