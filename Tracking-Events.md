@@ -1,10 +1,8 @@
 The methods below provide an easy way to track certain pre-defined events like Identify, Checkout, Add to Cart, Check-in, Buy, etc.
 
-In addition the SDK supports tracking of certain events - App Open and Notification tracking natively. You can learn more about these events [here] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Events-tracked-by-SDK).
+In addition the SDK supports tracking of certain events - App Open and Notification tracking natively. You can learn more about these events [here](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Events-tracked-by-SDK).
 
 Your application can also send custom JSON to Blueshift
-
-#Event tracking methods#
 
 ## 1. Custom Events ##
 
@@ -34,6 +32,7 @@ Blueshift
 
 ```
 
+> Note: Use [Android Advertising ID](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en) as device id.
 
 
 ## 3. Screen View ##
