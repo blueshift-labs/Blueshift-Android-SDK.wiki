@@ -1,6 +1,6 @@
 Integrating the Blueshift Android SDK to your app is pretty simple and straight forward. All you need to do is to follow the steps given below one-by-one.
 
-> Blueshift Android SDK released with Firebase integration is on Beta. Please write to us on support@getblueshift.com if you have any feedbacks.
+> Blueshift Android SDK (v1.0.9.b1) released with Firebase support is on Beta. Please write to us on support@getblueshift.com if you have any feedbacks.
 
 ### 1. Add Firebase to Your App
 Blueshift SDK uses FCM to deliver push messages to your app. Before starting the Blueshift Android SDK integration, you need to [Add Firebase to Your App](https://firebase.google.com/docs/android/setup).
@@ -16,7 +16,7 @@ Update your `build.gradle` file with any one of the following two code snippets 
 
 dependencies {
     // BlueShift SDK
-    compile('com.blueshift:android-sdk:1.0.4') { transitive = true }
+    compile('com.blueshift:android-sdk:1.0.9.b1') { transitive = true }
 }
 ```
 
@@ -34,7 +34,7 @@ dependencies {
     compile 'org.jetbrains:annotations:13.0'
 
     // BlueShift SDK
-    compile 'com.blueshift:android-sdk:1.0.4'
+    compile 'com.blueshift:android-sdk:1.0.9.b1'
 }
 ```
 #### 2. Using .AAR file ###
@@ -60,7 +60,7 @@ dependencies {
     compile 'org.jetbrains:annotations:13.0'
 
     // BlueShift SDK
-    compile(name: 'blueshift-android-sdk-1.0.4', ext: 'aar')
+    compile(name: 'blueshift-android-sdk-1.0.9.b1', ext: 'aar')
 }
 ```
 
@@ -109,19 +109,19 @@ Configuration configuration = new Configuration();
 configuration.setAppIcon(R.mipmap.ic_launcher);
 configuration.setApiKey("YOUR_BLUESHIFT_API_KEY");
 
-// == Deeplink ==
+// == Deeplink (Optional) ==
 configuration.setProductPage(ProductActivity.class);
 configuration.setCartPage(CartActivity.class);
 configuration.setOfferDisplayPage(OfferDisplayActivity.class);
 
-// == Notification ==
+// == Notification (Optional) ==
 configuration.setLargeIconResId(R.drawable.notification_big_icon);
 configuration.setSmallIconResId(R.drawable.notification_small_icon);
 int color = ContextCompat.getColor(getApplicationContext(), R.color.notification_color);
 configuration.setNotificationColor(color);
 configuration.setDialogTheme(R.style.dialog_theme); // for dialog type notifications
 
-// == Batched Events ==
+// == Batched Events (Optional) ==
 /*
  * This is the time interval used for batching events which are then sent to
  * Blueshift using the bulk events api call. It defaults to 30 min if not set.
