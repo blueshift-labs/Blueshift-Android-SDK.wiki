@@ -1,4 +1,4 @@
-The SDK has 3 different APIs to fetch live content from the Blueshift server. We need to provide a slot name (ex: Editors_Picks_Json) with the API to get the corresponding content.
+The SDK provides 3 API methods to fetch live content from the Blueshift servers. We need to provide a slot name (eg: Editors_Picks_Json) and the context to get the corresponding content.
 
 Following are the sample codes for using the live content API from Blueshift Android SDK.
 
