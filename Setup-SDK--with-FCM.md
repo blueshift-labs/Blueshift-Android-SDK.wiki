@@ -1,12 +1,9 @@
 Integrating the Blueshift Android SDK to your app is pretty simple and straight forward. All you need to do is to follow the steps given below one-by-one.
 
-> Blueshift Android SDK (v1.0.9.b1) released with Firebase support is on Beta. Please write to us on support@getblueshift.com if you have any feedbacks.
-
 ### 1. Add Firebase to Your App
 Blueshift SDK uses FCM to deliver push messages to your app. Before starting the Blueshift Android SDK integration, you need to [Add Firebase to Your App](https://firebase.google.com/docs/android/setup).
 
 ### 2. Get the Blueshift Android SDK
-[![Download](https://api.bintray.com/packages/nipun/maven/android-sdk/images/download.svg) ](https://bintray.com/nipun/maven/android-sdk/_latestVersion)
 
 #### 1. From jCenter ###
 Update your `build.gradle` file with any one of the following two code snippets to get the SDK from jCenter.
@@ -16,7 +13,7 @@ Update your `build.gradle` file with any one of the following two code snippets 
 
 dependencies {
     // BlueShift SDK
-    compile('com.blueshift:android-sdk:1.0.9.b1') { transitive = true }
+    compile('com.blueshift:android-sdk:1.1.0') { transitive = true }
 }
 ```
 
@@ -34,7 +31,7 @@ dependencies {
     compile 'org.jetbrains:annotations:13.0'
 
     // BlueShift SDK
-    compile 'com.blueshift:android-sdk:1.0.9.b1'
+    compile 'com.blueshift:android-sdk:1.1.0'
 }
 ```
 #### 2. Using .AAR file ###
@@ -60,7 +57,7 @@ dependencies {
     compile 'org.jetbrains:annotations:13.0'
 
     // BlueShift SDK
-    compile(name: 'blueshift-android-sdk-1.0.9.b1', ext: 'aar')
+    compile(name: 'blueshift-android-sdk-1.1.0', ext: 'aar')
 }
 ```
 
