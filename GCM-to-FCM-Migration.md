@@ -3,14 +3,17 @@ The very first stable version of the Blueshift Android SDK with FCM is v1.1.0. I
 ## 1. Import you GCM project as a Firebase project
 [Official documentation](https://developers.google.com/cloud-messaging/android/android-migrate-fcm#import_your_gcm_project_as_a_firebase_project)
 
-## 2. Add FCM sdk in the app-level build.gradle
+## 2. Add Firebase to your project
+[Add Firebase to Your App](https://firebase.google.com/docs/android/setup).
+
+## 3. Add FCM sdk in the app-level build.gradle
 ```java
 dependencies {
   compile "com.google.firebase:firebase-messaging:9.0.0"
 }
 ```
 
-## 3. Remove the permissions required by GCM
+## 4. Remove the permissions required by GCM
 > AndroidManifest.xml before
 ```xml
 <!-- For GCM notification -->
@@ -43,7 +46,7 @@ dependencies {
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 ```
 
-## 4. Remove the receiver from the app manifest
+## 5. Remove the receiver from the app manifest
 > AndroidManifest.xml before
 ```xml
 <receiver
@@ -77,7 +80,7 @@ dependencies {
 
 No receiver
 
-## 5. Deep link receiver
+## 6. Deep link receiver
 > AndroidManifest.xml before
 ```xml
 <receiver android:name="com.blueshift.rich_push.RichPushActionReceiver">
