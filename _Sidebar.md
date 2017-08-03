@@ -1,4 +1,4 @@
-- [Integration](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki#integration)
+- [Home](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki)
 - Setup SDK
     - [GCM version](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK)
     - [FCM version](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK--with-FCM)
@@ -12,6 +12,6 @@
     - [Push Notification & Alerts](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Push-Notifications-&-Alerts)
     - [Checking bundle for Notification payload](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Checking-if-bundle-has-Blueshift's-Notification-Payload)
     - [Overriding dependencies](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Excluding-dependencies)
-    - [The JSON Payload](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/JSON-Payload-Explained)
-    - [Migrate from GCM version of SDK to FCM version](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/GCM-to-FCM-Migration)
+    - [The Notification Payload Explained](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/JSON-Payload-Explained)
+- [Migrate from GCM version of SDK to FCM version](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/GCM-to-FCM-Migration)
 
