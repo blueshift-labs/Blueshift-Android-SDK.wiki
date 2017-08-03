@@ -116,7 +116,15 @@ userInfo.setEmail(email);
 // It is important to save the instance once an updation is made on UserInfo
 userInfo.save(context);
 ```
+<a name="proguard_rules"></a>
+## Proguard Rules
+Add the following lines to your `proguard-rules.pro` file to exclude the Blueshift Android SDK
 
-That's it! You are all set to start using the sdk!
+```java
+-keep class com.blueshift.** { *; }
+-dontwarn com.blueshift.**
+```
 
-Next step is to start [Tracking Events] (https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
+That's it! You are all set to start using the SDK!
+
+Next step is to start [Tracking Events](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Tracking-Events)
