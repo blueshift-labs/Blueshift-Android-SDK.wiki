@@ -1,4 +1,4 @@
-The very first stable version of the Blueshift Android SDK with FCM is v1.1.0. If you are planning to start a fresh integration, please visit this [documentation](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK--with-FCM). This doc is exclusively for the developers who are planning to migrate from the SDK with GCM to the SDK with FCM.
+If you are planning to start a fresh integration, please visit this [documentation](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK--with-FCM). This doc is exclusively for the developers who are planning to migrate from the SDK with GCM to the SDK with FCM.
 
 ## 1. Import you GCM project as a Firebase project
 [Official documentation](https://developers.google.com/cloud-messaging/android/android-migrate-fcm#import_your_gcm_project_as_a_firebase_project)
