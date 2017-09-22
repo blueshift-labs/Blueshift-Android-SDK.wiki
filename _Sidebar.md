@@ -6,6 +6,7 @@
 - [Batch and real-time events](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Batch-&-Real-time-events)
 - [Events tracked by SDK](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Events-tracked-by-SDK)
 - [Live content API](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Live-Content)
+- [Rich Push Notification](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Rich-Push-Notification)
 - Advanced
     - [Override Notification Framework](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Overriding-notification-framework)
     - [Override Notification Clicks](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Overriding-Notification-Clicks)
