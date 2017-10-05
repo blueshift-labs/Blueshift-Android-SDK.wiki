@@ -111,6 +111,19 @@ Add the following block inside `<application>` tag to enable deep-linking from n
     </intent-filter>
 </receiver>
 ```
+To track installation referrer automatically, add the following lines inside your `<application>` tag.
+```xml
+<receiver
+    android:name="com.blueshift.receiver.AppInstallReceiver"
+    android:exported="true">
+    <intent-filter>
+        <action android:name="com.android.vending.INSTALL_REFERRER" />
+
+        <data android:scheme="package" />
+    </intent-filter>
+</receiver>
+```
+
 ### 4. Initialize the Blueshift SDK
 To initialize the SDK, add the following code inside `onCreate()` of your `Application` file.
 
