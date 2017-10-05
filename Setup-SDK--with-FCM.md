@@ -13,7 +13,7 @@ Update your `build.gradle` file with any one of the following two code snippets 
 
 dependencies {
     // BlueShift SDK
-    compile('com.blueshift:android-sdk:1.1.0') { transitive = true }
+    compile('com.blueshift:android-sdk:1.1.2.fcm') { transitive = true }
 }
 ```
 
@@ -31,7 +31,7 @@ dependencies {
     compile 'org.jetbrains:annotations:13.0'
 
     // BlueShift SDK
-    compile 'com.blueshift:android-sdk:1.1.0'
+    compile 'com.blueshift:android-sdk:1.1.2.fcm'
 }
 ```
 #### 2. Using .AAR file ###
@@ -57,7 +57,7 @@ dependencies {
     compile 'org.jetbrains:annotations:13.0'
 
     // BlueShift SDK
-    compile(name: 'blueshift-android-sdk-1.1.0', ext: 'aar')
+    compile(name: 'blueshift-android-sdk-1.1.2.fcm', ext: 'aar')
 }
 ```
 
