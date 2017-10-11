@@ -1,11 +1,16 @@
-> This change requires SDK version 1.1.2.fcm or above
+> Note: This change requires SDK version 1.1.2.fcm or above
 
 The client app can override the messaging framework of Blueshift Android SDK.
 
-To get the new token when it gets refreshed by FCM SDK, you can override the class `BlueshiftInstanceIdService`.
+### BlueshiftInstanceIdService
+
+Following steps will help you override the Blueshift's implementation of FCM Instance Id Service.
+
+1. Extend the class `BlueshiftInstanceIdService` to get notified when the FCM token gets refreshed.
 
 ```java
 public class YourInstanceIdService extends BlueshiftInstanceIdService {
+
   @Override
   public void onTokenRefresh() {
     super.onTokenRefresh(); // this is required.
@@ -16,7 +21,7 @@ public class YourInstanceIdService extends BlueshiftInstanceIdService {
 }
 ```
 
-When you override this service, you should also mention this in you `AndroidManifest.xml`
+2. Register the service inside `AndroidManifest.xml`
 
 ```xml
 <service
