@@ -111,3 +111,20 @@ No receiver
     </intent-filter>
 </receiver>
 ```
+
+## 7. Register the FCM services for Blueshift SDK
+For SDK version `v1.1.2.fcm` and above, register the following services to do the FCM registration and Message handling by the SDK.
+
+```xml
+<service android:name="com.blueshift.fcm.BlueshiftMessagingService">
+    <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+    </intent-filter>
+</service>
+
+<service android:name="com.blueshift.fcm.BlueshiftInstanceIdService">
+    <intent-filter>
+        <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+    </intent-filter>
+</service>
+```
