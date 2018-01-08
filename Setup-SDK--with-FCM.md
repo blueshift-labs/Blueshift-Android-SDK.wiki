@@ -1,4 +1,6 @@
-Integrating the Blueshift Android SDK to your app is pretty simple and straight forward. All you need to do is to follow the steps given below one-by-one.
+Integrating the Blueshift Android SDK to your app is pretty simple and straightforward. All you need to do is to follow the steps given below one-by-one.
+
+> Note: Please follow [this](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK-with-FCM-(v2.0.beta-and-above)) document if you're using v2.0.beta or above.
 
 ### 1. Add Firebase to Your App
 Blueshift SDK uses FCM to deliver push messages to your app. Before starting the Blueshift Android SDK integration, you need to [Add Firebase to Your App](https://firebase.google.com/docs/android/setup).
