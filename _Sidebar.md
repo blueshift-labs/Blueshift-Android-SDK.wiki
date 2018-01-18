@@ -16,4 +16,5 @@
     - [The Notification Payload Explained](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/JSON-Payload-Explained)
     - [Overriding GCM Registration](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Overriding-GCM-Registration)
 - [Migrate from GCM version of SDK to FCM version](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/GCM-to-FCM-Migration)
-
+- Documentation for v2.0.+
+    - [Setup SDK](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Setup-SDK-with-FCM-(v2.0.beta-and-above))
