@@ -78,7 +78,7 @@ Add the following permissions to your `AndroidManifest.xml`
 <!-- For scheduling network operations effectively -->
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
-<!-- For analytical purpose -->
+<!-- For analytical purpose (optional) -->
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 ```
 For SDK version `v1.1.2.fcm` and above, register the following services to do the FCM registration and Message handling by the SDK.
