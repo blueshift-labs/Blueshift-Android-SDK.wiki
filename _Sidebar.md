@@ -8,6 +8,7 @@
 - [Live content API](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Live-Content)
 - [Rich Push Notification](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Rich-Push-Notification)
 - Advanced
+    - [Override JobScheduler job ids used by Blueshift Android SDK](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Override-JobScheduler-job-ids-used-by-Blueshift-Android-SDK)
     - [Override Notification Framework](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Overriding-notification-framework)
     - [Override Notification Clicks](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Overriding-Notification-Clicks)
     - [Push Notification & Alerts](https://github.com/blueshift-labs/Blueshift-Android-SDK/wiki/Push-Notifications-&-Alerts)
