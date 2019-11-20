@@ -1,4 +1,4 @@
-
+> IMPORTANT: This Wiki is deprecated. Please refer the [official documentation](https://help.blueshift.com/hc/en-us/articles/115002731534).
 
 ## Blueshift-Android-SDK ##
 
